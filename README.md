@@ -4,7 +4,6 @@
 ## Topic of Choice and Query
 =======
 Topic of Choice and Query
->>>>>>> e185e0837957598b79d14328903c88f6afc5c2c3
 
 Should AI-Generated Content Be Labeled? The EU AI Act’s Transparency Rules
 The European Commission updated its guidelines on December 1, 2026. The rules cover informing people when they are interacting directly with certain AI systems and labeling certain AI-generated or manipulated content, including deepfakes. European Commission guidelines
@@ -18,10 +17,3 @@ Discussion question: If AI labels are easy to overlook or remove, who should be 
 Emily Zhu - 127659266\
 Rushi Patel - 117870253\
 Timothy Immanuel - 108271263
-=======
-Team Members
-
-Emily Zhu - 127659266
-Rushi Patel - 117870253
-Timothy Immanuel - 108271263
->>>>>>> e185e0837957598b79d14328903c88f6afc5c2c3
